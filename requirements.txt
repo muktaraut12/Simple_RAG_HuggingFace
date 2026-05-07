@@ -1,0 +1,33 @@
+# --- Backend & API Server ---
+fastapi             # High-performance web framework for building APIs
+uvicorn[standard]   # ASGI server to run FastAPI
+pydantic-settings   # Environment variable management
+python-multipart    # Requirement for handling file uploads (PDFs/Docs)
+
+# --- RAG Orchestration & LLM ---
+langchain           # Framework for LLM application development
+langchain-community # Community-led integrations (loaders, etc.)
+langchain-openai    # OpenAI specific integration (or use langchain-anthropic / langchain-google-genai)
+llama-index         # Alternative to LangChain, excellent for data indexing
+openai              # Official OpenAI SDK
+
+# --- Vector Database & Embeddings ---
+chromadb            # Lightweight, local vector database (good for live sessions)
+sentence-transformers # For local embedding models (HuggingFace)
+tiktoken            # Fast BPE tokenizer for OpenAI models
+
+# --- Document Processing ---
+pypdf               # Reading PDF files
+python-docx         # Reading Word documents
+unstructured        # Partitioning and cleaning diverse document types
+
+# --- Frontend (Python-based Options) ---
+streamlit           # Fast way to build a UI for data/AI apps
+# chainlit          # (Optional) Specifically designed for chat interfaces
+
+# --- Utilities ---
+python-dotenv       # Loading .env files for API keys
+tqdm                # Progress bars for processing documents
+requests            # Standard HTTP library
+langchain-huggingface
+sentence-transformers
